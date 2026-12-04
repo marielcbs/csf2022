@@ -4,7 +4,7 @@ export default function History() {
   return (
     <section className="bg-white py-16 md:py-24">
       <div className="container-csf">
-        <div className="grid overflow-hidden rounded-lg bg-[#102a4c] text-white shadow-2xl shadow-[#102a4c]/20 lg:grid-cols-[1fr_1.15fr]">
+        <div className="grid overflow-hidden rounded-lg bg-[#102a4c] text-white shadow-2xl shadow-[#102a5c]/20 lg:grid-cols-[1fr_1.15fr]">
           <div className="flex flex-col justify-center p-8 md:p-12">
             <p className="text-sm font-extrabold uppercase tracking-[0.2em] text-[#79d6ff]">
               Desde 1951
