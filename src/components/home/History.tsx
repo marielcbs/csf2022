@@ -10,7 +10,7 @@ export default function History() {
               Desde 1951
             </p>
             <h2 className="mt-4 text-4xl font-black leading-tight md:text-6xl">
-              74 anos de história em Alagoinhas
+              75 anos de história em Alagoinhas
             </h2>
             <p className="mt-6 text-lg leading-8 text-sky-100">
               Uma trajetória dedicada à educação integral, à espiritualidade
